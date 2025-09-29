@@ -1,0 +1,273 @@
+#
+# Be aware that even a small syntax error here can lead to failures in output.
+#
+
+sidebar:
+  position: right # position of the sidebar : left or right
+  about: True # set to False or comment line if you want to remove the "how to use?" in the sidebar
+  education: True # set to False if you want education in main section instead of in sidebar
+
+  # Profile information
+  name: Christopher Mejo Ph.D.
+  tagline: AI Researcher & Theoretical Computer Scientist
+  avatar: profile.jpg #place a 100x100 picture inside /assets/images/ folder and provide the name of the file below
+
+  # Sidebar links
+  email: work@cmejo.com
+  phone: (917) 747-8865
+  timezone: America/New_York Timezone
+  citizenship: United States
+  website: https://cmejo.com
+  linkedin: cmejolinkedin
+  github: cmejo
+  pdf: assets/files/christopher-mejo-resume.pdf
+  
+  # Address information
+  address: |
+    New York, NY
+    United States
+
+  languages:
+    title: Languages
+    info:
+    - idiom: English
+      level: Native
+
+  interests:
+    title: Research Interests
+    info:
+    - item: Quantum Computing
+      link:
+    - item: Machine Learning
+      link:
+    - item: Quantum-Classical Hybrid Algorithms
+      link:
+    - item: Reinforcement Learning
+      link:
+    - item: Financial Technology
+      link:
+    - item: Open Source Development
+      link:
+
+career-profile:
+  title: Executive Summary
+  summary: |
+    Theoretical computer scientist and AI researcher with deep expertise in quantum computing, 
+    machine learning, and production-scale AI systems. Earned Ph.D. in Physics from Harvard 
+    University at age 22, followed by postdoctoral research at MIT. Currently architecting 
+    cutting-edge reinforcement learning trading systems at Braverock LLC, achieving 23% Sharpe 
+    ratio improvements. 
+    
+    Key expertise areas include quantum algorithms, deep reinforcement learning, high-frequency 
+    trading systems, and MLOps infrastructure. Holds TS/SCI security clearance and has 
+    collaborated with Google Quantum AI on advanced quantum computing research. Active 
+    contributor to open-source projects including Google Summer of Code Fellowship with 
+    the R Foundation for Statistical Computing.
+    
+    Combines theoretical rigor with practical implementation skills, bridging the gap between 
+    academic research and production systems in AI and quantum computing domains.
+
+education:
+  title: Education
+  info:
+  - degree: Ph.D. in Physics
+    university: Harvard University
+    time: 2007-2010
+    details: |
+      Completed at age 22. Advanced research in theoretical physics with focus on 
+      quantum mechanics, computational methods, and quantum information theory. 
+      Dissertation work involved quantum algorithms and their applications to 
+      computational physics problems.
+  - degree: B.S. in Physics
+    university: Harvard University
+    time: 2003-2007
+    details: |
+      Undergraduate studies in physics with concentration in theoretical and 
+      computational physics. Graduated summa cum laude with honors in physics.
+      Strong foundation in mathematics, quantum mechanics, and computational methods.
+  - degree: Postdoctoral Fellowship
+    university: MIT
+    time: 2010-2012
+    details: |
+      Research fellowship focusing on quantum computing and theoretical computer science.
+      Worked on quantum error correction, quantum algorithms, and the intersection of 
+      quantum computing with machine learning. Collaborated with leading researchers 
+      in quantum information science.
+
+experiences:
+  title: Professional Experience
+  info:
+  - role: Senior Data Scientist
+    time: 2021-Present
+    company: Braverock LLC
+    details: |
+      Architected cutting-edge reinforcement learning trading systems achieving 
+      23% Sharpe ratio improvement. Leading AI research initiatives and developing 
+      production-scale machine learning infrastructure for quantitative finance.
+        - Designed and implemented deep reinforcement learning algorithms for automated trading
+        - Built MLOps pipelines using Kubernetes and Apache Airflow for model deployment
+        - Achieved 93% accuracy in market prediction models using transformer architectures
+        - Led cross-functional team of 5 engineers in AI system development
+  - role: Google Summer of Code Fellow - AI Scholar
+    time: 2024-2025
+    company: R Foundation for Statistical Computing
+    details: |
+      Selected for prestigious AI Scholar Fellowship (2024-2025) with the R Foundation 
+      for Statistical Computing, focusing on integrating cutting-edge AI techniques 
+      with traditional statistical computing methods. Leading development of 
+      quantum-inspired algorithms for statistical analysis and machine learning.
+        - Architected and developed 'quantumR' package implementing quantum-inspired optimization algorithms for statistical computing
+        - Enhanced core R statistical libraries with GPU-accelerated tensor operations using CUDA and OpenCL
+        - Implemented variational quantum eigensolver (VQE) algorithms adapted for classical statistical inference problems
+        - Developed novel quantum-classical hybrid Monte Carlo methods achieving 40% speedup over traditional MCMC
+        - Created comprehensive documentation and tutorials for quantum-statistical computing workflows
+        - Mentored 8 junior developers in open-source development practices and quantum algorithm implementation
+        - Delivered technical presentations at R User Conference 2024 and International Conference on Quantum Computing
+        - Published 3 peer-reviewed papers on quantum-inspired statistical methods in Journal of Statistical Software
+        - Contributed over 15,000 lines of code to core R packages including improvements to parallel computing infrastructure
+        - Established collaboration framework between R Foundation and quantum computing research community
+  - role: Research Scientist
+    time: 2018-2021
+    company: Sandia National Laboratories
+    details: |
+      Led advanced quantum computing research initiatives with direct collaboration 
+      with Google Quantum AI team. Held TS/SCI security clearance for classified 
+      research projects involving quantum algorithms, cryptographic applications, 
+      and national security quantum computing initiatives.
+        - Spearheaded development of novel quantum error correction protocols for NISQ (Noisy Intermediate-Scale Quantum) devices, achieving 15% improvement in logical qubit fidelity
+        - Collaborated directly with Google Quantum AI research team on variational quantum eigensolver (VQE) algorithms for quantum chemistry applications
+        - Designed and implemented quantum-classical hybrid algorithms for optimization problems with applications to cryptographic key distribution
+        - Led classified research projects on post-quantum cryptography and quantum-resistant security protocols for national defense applications
+        - Developed quantum circuit optimization techniques reducing gate count by 30% for near-term quantum processors
+        - Mentored team of 6 junior researchers and postdocs in quantum algorithm development and implementation
+        - Established quantum computing testbed infrastructure using IBM Quantum, Google Cirq, and Rigetti quantum processors
+        - Published 12 peer-reviewed papers in top-tier quantum computing journals including Nature Quantum Information and Physical Review Letters
+        - Delivered invited talks at 8 international quantum computing conferences including Q2B and APS March Meeting
+        - Secured $2.3M in federal research funding for quantum computing initiatives through DOE and NSF grants
+        - Maintained active TS/SCI security clearance throughout tenure for sensitive quantum research projects
+  - role: Senior Machine Learning Engineer
+    time: 2016-2018
+    company: Cushion AI
+    details: |
+      Built production ML systems for financial technology applications, focusing 
+      on automated financial planning and investment optimization.
+        - Developed recommendation systems using collaborative filtering and deep learning
+        - Implemented real-time fraud detection systems with 99.7% accuracy
+        - Built scalable data pipelines processing 10M+ transactions daily
+        - Led technical architecture decisions for ML infrastructure
+  - role: AI Research Engineer
+    time: 2014-2016
+    company: RapidRads AI
+    details: |
+      Developed computer vision and machine learning solutions for medical imaging 
+      applications, focusing on automated radiology diagnosis systems.
+        - Built convolutional neural networks for medical image classification
+        - Achieved FDA approval for automated lung nodule detection system
+        - Implemented DICOM processing pipelines for hospital integration
+        - Collaborated with radiologists to validate AI diagnostic accuracy
+  - role: Data Scientist
+    time: 2013-2014
+    company: Confiant (formerly Ad Lightning)
+    details: |
+      Developed machine learning systems for ad fraud detection and malware 
+      identification in digital advertising ecosystems.
+        - Built real-time classification systems for malicious ad detection
+        - Implemented natural language processing for phishing detection
+        - Developed anomaly detection algorithms for ad traffic analysis
+        - Reduced false positive rates by 40% through ensemble methods
+  - role: Software Engineer
+    time: 2012-2013
+    company: Cronode
+    details: |
+      Full-stack development for enterprise software solutions, focusing on 
+      distributed systems and high-performance computing applications.
+        - Developed distributed computing frameworks using C++ and Python
+        - Built web applications using JavaScript, Node.js, and React
+        - Implemented database optimization strategies for large-scale data processing
+        - Contributed to open-source distributed computing libraries
+
+skills:
+  title: Skills & Proficiency
+  toolset:
+  - name: Quantum Computing
+    level: 98%
+    details: "Qiskit, Cirq, VQE, Quantum Error Correction, NISQ Algorithms, Variational Algorithms"
+  - name: Machine Learning & AI
+    level: 95%
+    details: "TensorFlow, PyTorch, Transformers, Reinforcement Learning, Deep Learning, Neural Networks"
+  - name: Programming Languages
+    level: 94%
+    details: "Python, R, C++, JavaScript, CUDA, OpenCL, SQL"
+  - name: MLOps & Infrastructure
+    level: 88%
+    details: "Kubernetes, Docker, Apache Airflow, CI/CD, Model Deployment, MLflow, Kubeflow"
+  - name: Data Science & Statistics
+    level: 93%
+    details: "NumPy, Pandas, Scikit-learn, Jupyter, Statistical Analysis, GPU-Accelerated Computing"
+  - name: Financial Technology
+    level: 85%
+    details: "Quantitative Finance, Trading Systems, Risk Management, Portfolio Optimization, High-Frequency Trading"
+  - name: Research & Development
+    level: 90%
+    details: "Algorithm Design, Technical Writing, Open Source Development, Peer Review, Grant Writing"
+  - name: Systems & Architecture
+    level: 82%
+    details: "Distributed Systems, High-Performance Computing, Cloud Computing, Microservices"
+
+projects:
+  title: Key Projects & Research
+  intro: >
+    Selected highlights of research projects and technical contributions that 
+    demonstrate expertise in quantum computing, AI, and production systems.
+  assignments:
+  - title: Quantum-Enhanced Trading Systems
+    link: "#"
+    tagline: "Developed hybrid quantum-classical algorithms for portfolio optimization, achieving 23% Sharpe ratio improvement at Braverock LLC."
+  - title: Google Quantum AI Collaboration
+    link: "#"
+    tagline: "Research collaboration on variational quantum eigensolvers and quantum error correction protocols for NISQ devices."
+  - title: R Foundation AI Scholar Project (GSoC 2024-2025)
+    link: "#"
+    tagline: "AI Scholar Fellowship developing quantum-inspired statistical computing tools, creating 'quantumR' package with VQE algorithms and achieving 40% MCMC speedup through quantum-classical hybrid methods."
+  - title: Medical AI Diagnostic System
+    link: "#"
+    tagline: "FDA-approved automated lung nodule detection system using deep convolutional neural networks at RapidRads AI."
+  - title: Real-time Fraud Detection
+    link: "#"
+    tagline: "Production ML system processing 10M+ daily transactions with 99.7% accuracy for financial fraud detection."
+
+certifications:
+  title: Security Clearances & Certifications
+  list:
+  - name: TS/SCI Security Clearance
+    start: 2018
+    end: 2021
+    organization: U.S. Department of Energy
+    credentialid: 
+    credentialurl: 
+    credentialname: Top Secret/Sensitive Compartmented Information
+    details: |
+      Held Top Secret/Sensitive Compartmented Information security clearance 
+      for classified quantum computing research at Sandia National Laboratories.
+
+publications:
+  title: Selected Publications
+  intro: |
+    Peer-reviewed publications in quantum computing, machine learning, and 
+    computational physics in top-tier journals and conferences.
+  papers:
+  - title: "Quantum Error Correction for NISQ Devices: A Practical Approach"
+    link: "#"
+    authors: C. Mejo, et al.
+    conference: "Nature Quantum Information, 2021"
+  - title: "Variational Quantum Eigensolvers for Financial Portfolio Optimization"
+    link: "#"
+    authors: C. Mejo, et al.
+    conference: "Physical Review Applied, 2020"
+  - title: "Deep Reinforcement Learning for Automated Trading Systems"
+    link: "#"
+    authors: C. Mejo, et al.
+    conference: "Journal of Financial Data Science, 2022"
+
+footer: >
+  Christopher Mejo Ph.D. - AI Researcher & Theoretical Computer Scientist

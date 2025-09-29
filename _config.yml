@@ -1,0 +1,54 @@
+# Site Settings
+title: Christopher Mejo Ph.D.
+url: 'https://cmejo.github.io'
+baseurl: "" # the subpath of your site, e.g. /blog
+description: AI Researcher & Theoretical Computer Scientist specializing in quantum computing, machine learning, and production-scale AI systems.
+
+# Online-CV Theme Settings
+theme_skin: blue # blue turquoise green berry orange ceramic teal oceanstale
+chrome_mobile_color: #1976d2
+
+# Contact Information
+email: work@cmejo.com
+github_username: cmejo
+linkedin_username: cmejolinkedin
+
+# Build settings
+markdown: kramdown
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed
+
+# Compression
+compress-site: yes
+encoding: "utf-8"
+compress_html:
+  clippings: all
+  ignore:
+    envs: development
+
+# Development Settings
+port: 4000
+host: 0.0.0.0
+safe: false
+
+# Exclude from processing
+exclude:
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
+  - README.md
+  - temp-theme/

@@ -2,37 +2,185 @@
 @media (max-width: 767px) {
   body {
     padding: 0;
+    font-size: 16px; /* Increase base font size for better readability on mobile */
   }
 
   .sidebar-wrapper {
     position: static;
     width: inherit;
+    order: 1; /* Sidebar appears first on mobile */
   }
 
   .wrapper {
     display: block;
+    margin: 0;
+    max-width: 100%;
   }
 
   .main-wrapper {
-    padding: 30px;
+    padding: 20px;
+    order: 2; /* Main content appears after sidebar on mobile */
+    
+    .section-title {
+      font-size: 18px;
+      margin-bottom: 15px;
+    }
+    
+    .section {
+      margin-bottom: 40px;
+    }
   }
 
   .main-wrapper .time {
     position: static;
     display: block;
     margin-top: 5px;
+    font-size: 14px;
   }
 
-  .main-wrapper .upper-row {
-    margin-bottom: 0;
+  .main-wrapper .upper-row,
+  .main-wrapper .second-upper-row {
+    margin-bottom: 10px;
+    display: block; /* Stack elements vertically on mobile */
+  }
+
+  .main-wrapper .job-title,
+  .main-wrapper .degree,
+  .main-wrapper .cert-title,
+  .main-wrapper .recommendation-person {
+    font-size: 16px;
+    margin-bottom: 5px;
+  }
+
+  /* Improve sidebar on mobile */
+  .sidebar-wrapper {
+    .profile-container {
+      padding: 20px;
+    }
+    
+    .name {
+      font-size: 28px;
+    }
+    
+    .tagline {
+      font-size: 14px;
+    }
+    
+    .container-block {
+      padding: 20px;
+    }
+    
+    .contact-list {
+      .fas, .fab, .far {
+        font-size: 16px;
+      }
+      
+      li {
+        margin-bottom: 12px;
+      }
+    }
+  }
+
+  /* Make buttons more touch-friendly */
+  .print-button,
+  .pdf-button {
+    position: fixed;
+    padding: 12px 18px;
+    font-size: 16px;
+    min-height: 44px; /* Apple's recommended minimum touch target */
+    min-width: 44px;
+  }
+
+  .print-button {
+    top: 10px;
+    right: 70px;
+  }
+
+  .pdf-button {
+    top: 10px;
+    right: 10px;
+  }
+
+  /* Improve skill bars on mobile */
+  .skillset {
+    .level-title {
+      margin-bottom: 8px;
+    }
+    
+    .level-bar {
+      height: 14px; /* Slightly larger for easier viewing */
+    }
+    
+    .level-bar-inner {
+      height: 14px;
+    }
   }
 }
 /* Small devices (tablets, 768px and up) */
 @media (min-width: 768px) {
+  body {
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .wrapper {
+    display: grid;
+    grid-template-columns: 1fr 2fr; /* Adjust grid for tablets */
+    margin: 0 auto;
+  }
+
+  .sidebar-wrapper {
+    grid-column: span 1;
+    
+    .profile-container {
+      padding: 25px;
+    }
+    
+    .container-block {
+      padding: 25px;
+    }
+  }
+
+  .main-wrapper {
+    grid-column: span 1;
+    padding: 40px;
+    
+    .section {
+      margin-bottom: 50px;
+    }
+  }
+
+  /* Improve button positioning for tablets */
+  .print-button {
+    right: 80px;
+  }
+
+  .pdf-button {
+    right: 20px;
+  }
 }
 
 /* Medium devices (desktops, 992px and up) */
 @media (min-width: 992px) {
+  body {
+    padding: 30px;
+  }
+
+  .wrapper {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    max-width: 1000px;
+  }
+
+  .sidebar-wrapper {
+    grid-column: span 3;
+  }
+
+  .main-wrapper {
+    grid-column: span 7;
+    padding: 60px;
+  }
+
   .skillset .level-title {
     float: left;
     width: 30%;
@@ -44,6 +192,15 @@
     float: left;
     position: relative;
     top: 1px;
+  }
+
+  /* Restore original button positioning for desktop */
+  .print-button {
+    right: 120px;
+  }
+
+  .pdf-button {
+    right: 20px;
   }
 }
 
@@ -59,6 +216,67 @@
 @media (min-width: 1200px) {
 }
 
-/* Ex-Large devices (large desktops, 1200px and up) */
+/* Large devices (large desktops, 1200px and up) */
+@media (min-width: 1200px) {
+  .wrapper {
+    max-width: 1200px;
+  }
+}
+
+/* Ex-Large devices (large desktops, 1400px and up) */
 @media (min-width: 1400px) {
+  .wrapper {
+    max-width: 1400px;
+  }
+}
+
+/* Touch device optimizations */
+@media (hover: none) and (pointer: coarse) {
+  /* Enhance touch targets */
+  a {
+    min-height: 44px;
+    display: inline-block;
+    padding: 8px 4px;
+  }
+
+  .contact-list a {
+    padding: 10px 0;
+    display: block;
+  }
+
+  /* Improve button touch targets */
+  .print-button,
+  .pdf-button {
+    min-height: 48px;
+    min-width: 48px;
+    padding: 12px 16px;
+  }
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .avatar {
+    /* Ensure crisp images on retina displays */
+    image-rendering: -webkit-optimize-contrast;
+    image-rendering: crisp-edges;
+  }
+}
+
+/* Landscape orientation on mobile */
+@media (max-width: 767px) and (orientation: landscape) {
+  .sidebar-wrapper .profile-container {
+    padding: 15px;
+  }
+  
+  .sidebar-wrapper .name {
+    font-size: 24px;
+  }
+  
+  .main-wrapper {
+    padding: 15px;
+  }
+  
+  .main-wrapper .section {
+    margin-bottom: 30px;
+  }
 }

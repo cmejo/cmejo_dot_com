@@ -17,7 +17,7 @@ personal-website/
 ├── _sass/                  # Theme styles (from online-cv)
 ├── assets/
 │   ├── images/
-│   │   └── profile.jpg     # Professional headshot from cmejo.com
+│   │   └── profile.png     # Professional headshot from cmejo.com
 │   ├── files/
 │   │   └── christopher-mejo-resume.pdf  # Resume PDF download
 │   └── css/               # Compiled styles
@@ -95,7 +95,7 @@ theme: online-cv
 sidebar:
   name: Christopher Mejo
   tagline: AI Researcher & Theoretical Computer Scientist
-  avatar: profile.jpg
+  avatar: profile.png
   email: work@cmejo.com
   phone: (917) 747-8865
   website: cmejo.com

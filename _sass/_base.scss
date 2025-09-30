@@ -20,12 +20,21 @@ h6 {
 
 a {
   color: darken($theme-color, 15%);
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+  
   &:hover {
     text-decoration: underline;
     color: darken($theme-color, 30%);
   }
+  
   &:focus {
     text-decoration: none;
+    outline: 2px solid darken($theme-color, 15%);
+    outline-offset: 2px;
+  }
+  
+  &:active {
+    color: darken($theme-color, 40%);
   }
 }
 
@@ -40,6 +49,8 @@ p {
   max-width: 1000px;
   margin: 0 auto;
   position: relative;
+  width: 100%;
+  min-height: 100vh;
   @include box-shadow(0px 2px 4px rgba(0, 0, 0, 0.1));
 }
 
@@ -87,7 +98,7 @@ p {
     .fas,
     .fab,
     .far {
-      margin-right: 5px;
+      margin-right: 8px;
       font-size: 18px;
       vertical-align: middle;
     }
@@ -95,6 +106,21 @@ p {
       margin-bottom: 15px;
       &:last-child {
         margin-bottom: 0;
+      }
+    }
+    a {
+      display: block;
+      padding: 5px 0;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        text-decoration: none;
+        transform: translateX(5px);
+      }
+      
+      &:focus {
+        outline: 2px solid rgba(255, 255, 255, 0.5);
+        outline-offset: 2px;
       }
     }
   }
